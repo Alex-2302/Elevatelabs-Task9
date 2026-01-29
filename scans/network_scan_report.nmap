@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Thu Jan 29 02:56:47 2026 as: /usr/lib/nmap/nmap --privileged -sV -O -oA network_scan_report 10.0.2.15
+Nmap scan report for 10.0.2.15
+Host is up (0.00016s latency).
+All 1000 scanned ports on 10.0.2.15 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Jan 29 03:00:15 2026 -- 1 IP address (1 host up) scanned in 208.59 seconds

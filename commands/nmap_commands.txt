@@ -1,0 +1,7 @@
+nmap -sn 192.168.1.0/24
+nmap 192.168.1.10
+nmap -sV 192.168.1.10
+sudo nmap -O 192.168.1.10
+nmap --script vuln 192.168.1.10
+nmap -sV -O 192.168.1.10 -oA scans/network_scan_report
+
